@@ -58,6 +58,7 @@ A curated list of awesome Model Context Protocol (MCP) servers, APIs, and tools 
 * [World News API MCP](https://github.com/ddsky/world-news-api-mcp) - Enables AI assistants to search for global news, extract article sentiment, filter by location, and analyze entities.
 * [Realtime News MCP](https://github.com/devjiel/mcp-news-server) - A lightweight integration with NewsAPI to pull current top headlines and market news context.
 * [CryptoPanic MCP](https://github.com/kukapay/cryptopanic-mcp-server) - Delivers the latest cryptocurrency news to AI agents, powered by CryptoPanic. Covers headlines, sentiment flags, and source metadata across coins.
+* [Mooncatcher Wire](https://github.com/TEA-Core/mooncatcherwire-mcp) - Free hosted remote MCP server for live crypto news ranked by market impact, with search, topic pages, and a daily AI digest.
 * [Crypto Sentiment MCP](https://github.com/kukapay/crypto-sentiment-mcp) - Delivers real-time cryptocurrency sentiment analysis to AI agents using aggregated social media and news data via Santiment.
 * [Crypto Fear & Greed MCP](https://github.com/kukapay/crypto-feargreed-mcp) - Provides real-time and historical Crypto Fear & Greed Index data. Lightweight signal server for market mood tracking.
 * [Polymarket MCP](https://github.com/berlinbra/polymarket-mcp) - Access prediction market data via Polymarket — market prices, probabilities, resolution dates, and historical volume for event-driven sentiment signals.
