@@ -16,6 +16,8 @@ A curated list of awesome Model Context Protocol (MCP) servers, APIs, and tools 
 * [Alpha Vantage MCP](https://github.com/alphavantage/alpha_vantage_mcp) - The official Alpha Vantage server. Real-time and historical stocks, ETFs, options, forex, crypto, fundamentals, and technical indicators. Uses Progressive Tool Discovery to minimize token costs.
 * [EODHD MCP](https://github.com/Enlavan/EODHD_MCP_server) - Exposes EOD Historical Data APIs to any MCP-compatible client. Covers 75+ tools including daily OHLCV, intraday, tick data, fundamentals, news, sentiment, and options.
 
+* [AI K-Stock Data](https://aikstockdata.com) - Free Korean stock end-of-day closes (not real-time) and DART disclosures for AI agents via MCP (https://mcp.aikstockdata.com/mcp). No signup, no API key.
+
 ### ⛓️ On-Chain & Crypto
 
 *Tools for tracking token prices, wallet balances, and blockchain state.*
